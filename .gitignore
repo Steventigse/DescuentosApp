@@ -1,0 +1,11 @@
+# Compilados
+/out/
+/*.class
+*.log
+# IDEs
+.vscode/
+.idea/
+*.iml
+# SO
+.DS_Store
+Thumbs.db
